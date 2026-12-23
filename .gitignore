@@ -1,0 +1,6 @@
+tokens.txt
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
